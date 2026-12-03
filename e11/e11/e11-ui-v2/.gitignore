@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+
+# Keep local credentials and environment-specific settings out of Git.
+.env*
+!.env.example
+
+# Local tooling and generated files.
+.npm/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+|-- .env.example
+|-- .gitignore
+|-- index.html
+|-- package.json
+|-- public
+    |-- favicon.svg
+|-- README.md
+|-- src
+    |-- api.js
+    |-- App.jsx
+    |-- components.jsx
+    |-- lib.js
+    |-- main.jsx
+    |-- pages
+        |-- SendPage.jsx
+        |-- SettingsPage.jsx
+        |-- TrackingPage.jsx
+    |-- settings.js
+    |-- styles.css
+|-- vite.config.js
