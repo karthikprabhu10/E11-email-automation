@@ -1,5 +1,7 @@
 |-- .env.example
 |-- .gitignore
+|-- E11-README.md
+|-- e11-workflow-v2.json
 |-- index.html
 |-- package.json
 |-- public
